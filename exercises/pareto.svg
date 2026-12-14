@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Chi phí và tỷ lệ giải quyết của cascade Haiku → Sonnet</title>
+<desc id="desc">Đường Pareto của 11 ngưỡng trên 1.000 ticket. Ngưỡng 0,6 là điểm rẻ nhất vượt mức 90%. Hình thoi đánh dấu Sonnet gọi trực tiếp.</desc>
+<rect width="1200" height="680" fill="#ffffff"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#142d45">
+<text x="56" y="54" font-size="30" font-weight="700">Chi phí và tỷ lệ giải quyết của cascade Haiku → Sonnet</text>
+<text x="56" y="90" font-size="18" fill="#466078">1.000 ticket giả lập  ·  Phí chuyển người bằng 0  ·  Nhãn trên đường Pareto là ngưỡng confidence</text>
+<text x="106" y="133" font-size="17" font-weight="600">Tỷ lệ ticket do agent giải quyết</text>
+<rect x="106" y="150" width="990" height="200" fill="#edf9f5"/>
+<line x1="106.0" y1="150.0" x2="106.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="106.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,000</text>
+<line x1="216.0" y1="150.0" x2="216.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="216.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,001</text>
+<line x1="326.0" y1="150.0" x2="326.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="326.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,002</text>
+<line x1="436.0" y1="150.0" x2="436.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="436.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,003</text>
+<line x1="546.0" y1="150.0" x2="546.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="546.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,004</text>
+<line x1="656.0" y1="150.0" x2="656.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="656.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,005</text>
+<line x1="766.0" y1="150.0" x2="766.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="766.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,006</text>
+<line x1="876.0" y1="150.0" x2="876.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="876.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,007</text>
+<line x1="986.0" y1="150.0" x2="986.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="986.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,008</text>
+<line x1="1096.0" y1="150.0" x2="1096.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="1096.0" y="580.0" text-anchor="middle" font-size="16" fill="#405b70" font-weight="400">0,009</text>
+<line x1="106.0" y1="550.0" x2="1096.0" y2="550.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="90.0" y="556.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">80%</text>
+<line x1="106.0" y1="450.0" x2="1096.0" y2="450.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="90.0" y="456.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">85%</text>
+<line x1="106.0" y1="350.0" x2="1096.0" y2="350.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="90.0" y="356.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">90%</text>
+<line x1="106.0" y1="250.0" x2="1096.0" y2="250.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="90.0" y="256.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">95%</text>
+<line x1="106.0" y1="150.0" x2="1096.0" y2="150.0" stroke="#d8e3eb" stroke-dasharray="none"/>
+<text x="90.0" y="156.0" text-anchor="end" font-size="16" fill="#405b70" font-weight="400">100%</text>
+<line x1="106.0" y1="350.0" x2="1096.0" y2="350.0" stroke="#08775b" stroke-dasharray="6 4"/>
+<text x="1080.0" y="339.0" text-anchor="end" font-size="17" fill="#00694e" font-weight="600">Gate 90%</text>
+<text x="601.0" y="618.0" text-anchor="middle" font-size="18" fill="#142d45" font-weight="600">Chi phí mỗi ticket do agent giải quyết (USD)</text>
+<polyline points="160.11,514.00 160.11,514.00 160.11,514.00 160.11,514.00 217.44,456.00 265.21,402.00 325.37,340.00 380.12,274.00 533.31,208.00 788.07,190.00 1051.50,184.00" fill="none" stroke="#2563a8" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="160.11" cy="514.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="214.1" y="531.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,0–0,3</text>
+<circle cx="217.44" cy="456.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="243.4" y="473.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,4</text>
+<circle cx="265.21" cy="402.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="292.2" y="420.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,5</text>
+<circle cx="325.37" cy="340.00" r="11" fill="#008162" stroke="#fff" stroke-width="3"/>
+<line x1="334.4" y1="350.0" x2="379.4" y2="402.0" stroke="#008162" stroke-dasharray="none"/>
+<text x="390.4" y="406.0" text-anchor="start" font-size="20" fill="#00694e" font-weight="700">Chọn 0,6  ·  90,5%  ·  0,001994 USD</text>
+<text x="390.4" y="436.0" text-anchor="start" font-size="18" fill="#405b70" font-weight="400">Tiết kiệm 75,64% so với gọi thẳng Sonnet</text>
+<circle cx="380.12" cy="274.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="354.1" y="266.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,7</text>
+<circle cx="533.31" cy="208.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="533.3" y="192.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,8</text>
+<circle cx="788.07" cy="190.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="788.1" y="174.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">0,9</text>
+<circle cx="1051.50" cy="184.00" r="6.5" fill="#2563a8" stroke="white" stroke-width="2"/>
+<text x="1076.5" y="189.0" text-anchor="middle" font-size="17" fill="#164a83" font-weight="600">1,0</text>
+<path d="M1006.48 175.00l9 9 -9 9 -9 -9Z" fill="#ae4d0a" stroke="white" stroke-width="1.5"/>
+<text x="1006.5" y="222.0" text-anchor="end" font-size="17" fill="#9a440f" font-weight="600">Sonnet trực tiếp</text>
+<text x="1006.5" y="246.0" text-anchor="end" font-size="16" fill="#9a440f" font-weight="400">98,3%  ·  0,008186 USD</text>
+<text x="56.0" y="658.0" text-anchor="start" font-size="15" fill="#486379" font-weight="400">Nguồn  ·  pareto.csv và baseline từ cascade.py, seed 42. Bốn ngưỡng từ 0,0 đến 0,3 trùng nhau.</text>
+</g>
+</svg>
